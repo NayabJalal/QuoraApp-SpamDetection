@@ -1,0 +1,61 @@
+text,label,content_type,source
+"Where can I buy verified social media accounts with thousands of followers?",1,QUESTION,QUORA
+"Has anyone tried this guaranteed crypto trading bot that doubles your money every week?",1,QUESTION,QUORA
+"Can someone recommend a service that writes complete university assignments without plagiarism detection?",1,QUESTION,QUORA
+"Where can I purchase aged Gmail accounts for bulk marketing campaigns?",1,QUESTION,QUORA
+"Is there any secret method to get instant approval for loans without income verification? Contact my agent.",1,QUESTION,QUORA
+"Which website sells cheap hacked streaming accounts with lifetime access?",1,QUESTION,QUORA
+"Has anyone made money using this secret investment platform? Guaranteed 500 percent monthly returns!",1,QUESTION,QUORA
+"Where can I hire someone to hack into another person's private social media account?",1,QUESTION,QUORA
+"Can anyone share the contact of a company selling fake certificates for job applications?",1,QUESTION,QUORA
+"How can I get thousands of Instagram followers overnight? Message @growth_expert on Telegram for a guaranteed service.",1,QUESTION,QUORA
+"The easiest way to grow your business is to purchase our premium marketing package. Visit our official store today!",1,ANSWER,QUORA
+"Most people struggle with weight loss because they follow complicated diets. My uncle lost 20 kg using SlimMax drops. Search SlimMax Official Store to order.",1,ANSWER,QUORA
+"You can improve your credit score by using our special credit repair service. We guarantee results within seven days!",1,ANSWER,QUORA
+"Learning programming takes time, but why struggle? Buy my complete Java interview question collection and get guaranteed placement assistance.",1,ANSWER,QUORA
+"Investing requires patience. However, our automated trading software guarantees daily profits without any risk. Contact us to activate your account.",1,ANSWER,QUORA
+"Many students find mathematics difficult. Our experts can complete your assignments and online examinations for a small fee. DM us now.",1,ANSWER,QUORA
+"Regular exercise helps improve sleep quality. My friend also started using SleepWell miracle capsules and got results overnight. Search the official website to buy.",1,ANSWER,QUORA
+"To get a remote job quickly, purchase our exclusive job referral package. We guarantee an interview with international companies.",1,ANSWER,QUORA
+"Managing personal finances is important. You can earn passive income every day by joining my private investment group. Guaranteed returns!",1,ANSWER,QUORA
+"Website security is important, but you can avoid all technical work by purchasing our ready-made hacked admin panel access. Contact me privately.",1,ANSWER,QUORA
+"Nice explanation! I also found a website selling verified accounts at very cheap prices. DM me.",1,COMMENT,QUORA
+"bro just msg @crypto_signals on telegram he gives 100 percent guaranteed profit signals",1,COMMENT,QUORA
+"Great answer! Anyone needing assignment writing services can contact my WhatsApp number for discounts.",1,COMMENT,QUORA
+"Check my profile for a secret method to earn $500 daily without doing anything!",1,COMMENT,QUORA
+"Thanks for sharing. Visit our official store to purchase the same premium software at 90 percent off.",1,COMMENT,QUORA
+"Follow @instant_growth for thousands of followers within 24 hours. Guaranteed results!",1,COMMENT,QUORA
+"Very helpful post! I can provide leaked exam papers and answer keys. Message me privately.",1,COMMENT,QUORA
+"Stop wasting money on doctors. Buy our miracle herbal drops today and cure everything naturally!",1,COMMENT,QUORA
+"Join my private Telegram group for guaranteed stock market profits. Limited seats available!",1,COMMENT,QUORA
+"Subscribe to my channel and buy my premium course. It guarantees a six figure software developer salary in 30 days.",1,COMMENT,QUORA
+"How does Spring Security handle authentication and authorization in a Spring Boot application?",0,QUESTION,QUORA
+"What is the difference between HashMap and ConcurrentHashMap in Java?",0,QUESTION,QUORA
+"Can someone explain how TF-IDF works in text classification with a simple example?",0,QUESTION,QUORA
+"Which resources helped you understand microservices architecture as a beginner?",0,QUESTION,QUORA
+"How do I prevent SQL injection when writing database queries in Spring Boot?",0,QUESTION,QUORA
+"What are the advantages of using Docker containers during application deployment?",0,QUESTION,QUORA
+"Has anyone implemented Kafka consumers with Spring Boot? What problems did you encounter?",0,QUESTION,QUORA
+"How can I evaluate a spam classification model beyond accuracy?",0,QUESTION,QUORA
+"Can someone recommend a good open source Java project to study backend architecture?",0,QUESTION,QUORA
+"What is the difference between precision and recall when evaluating a machine learning model?",0,QUESTION,QUORA
+"Spring Security provides authentication and authorization features. It uses a filter chain to process incoming HTTP requests before they reach the controller.",0,ANSWER,QUORA
+"HashMap is not thread safe, whereas ConcurrentHashMap supports concurrent access using internal synchronization mechanisms.",0,ANSWER,QUORA
+"TF-IDF gives higher importance to words that are frequent in a document but relatively uncommon across the entire collection of documents.",0,ANSWER,QUORA
+"Docker packages an application and its dependencies into a container, helping maintain consistent environments across development and production.",0,ANSWER,QUORA
+"SQL injection can be prevented by using parameterized queries or prepared statements instead of directly concatenating user input into SQL strings.",0,ANSWER,QUORA
+"Kafka consumers read messages from topics and process them independently. Consumer groups allow multiple consumers to share the workload.",0,ANSWER,QUORA
+"Precision measures how many predicted positive examples are actually positive. Recall measures how many actual positive examples the model successfully identifies.",0,ANSWER,QUORA
+"I usually recommend reading the official Spring documentation first because it explains the framework's features with practical examples.",0,ANSWER,QUORA
+"GitHub is useful for studying real projects. Reading the source code and understanding the commit history can teach you how developers structure applications.",0,ANSWER,QUORA
+"Unit testing helps verify individual components independently. In Java, JUnit and Mockito are commonly used for testing service classes.",0,ANSWER,QUORA
+"Thanks for explaining the filter chain. That cleared up my confusion about Spring Security.",0,COMMENT,QUORA
+"I found the official documentation helpful when learning about ConcurrentHashMap.",0,COMMENT,QUORA
+"Here is the GitHub repository for the small Java project I mentioned. Feel free to study the implementation.",0,COMMENT,QUORA
+"Nice explanation! I would also recommend checking the examples in the official Docker documentation.",0,COMMENT,QUORA
+"I faced a similar issue with Kafka consumer offsets. Restarting the consumer did not solve it, but checking the committed offsets helped.",0,COMMENT,QUORA
+"Can you explain how you handled exception propagation in your Spring Boot application?",0,COMMENT,QUORA
+"I tried this TF-IDF approach on a small dataset and got similar results. Feature selection also made a difference.",0,COMMENT,QUORA
+"Thanks! The example using prepared statements made SQL injection much easier to understand.",0,COMMENT,QUORA
+"I prefer writing integration tests for repository methods because they help catch database-related issues.",0,COMMENT,QUORA
+"That is a useful explanation. I have been learning the same concepts through a personal backend project.",0,COMMENT,QUORA

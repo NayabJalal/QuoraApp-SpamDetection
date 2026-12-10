@@ -1,0 +1,41 @@
+text,label,content_type,source
+"How does Spring Security handle authentication? The official documentation explains the filter chain and authentication providers.",0,QUESTION,QUORA
+"I recommend reading the Java documentation before using CompletableFuture for asynchronous programming.",0,ANSWER,QUORA
+"Does anyone have a good explanation of how Kafka consumer groups distribute partitions?",0,QUESTION,QUORA
+"The official PostgreSQL documentation has a useful section explaining indexes and query optimization.",0,ANSWER,QUORA
+"I found the explanation of Java HashMap collisions in the OpenJDK documentation helpful.",0,COMMENT,QUORA
+"Can someone explain the difference between Docker images and running containers with a practical example?",0,QUESTION,QUORA
+"For anyone learning machine learning, the scikit-learn user guide explains TF-IDF vectorization clearly.",0,ANSWER,QUORA
+"I used the official React documentation to understand how hooks manage component state.",0,COMMENT,QUORA
+"How does Elasticsearch analyze text before indexing it? I want to understand tokenizers and filters.",0,QUESTION,QUORA
+"The Spring Boot reference guide covers application configuration and dependency injection in detail.",0,ANSWER,QUORA
+"I am sharing the official Python documentation because it explains dictionary operations with examples.",0,COMMENT,QUORA
+"Is there a good resource for understanding database transactions and isolation levels?",0,QUESTION,QUORA
+"The Mockito documentation helped me understand how to mock dependencies in unit tests.",0,ANSWER,QUORA
+"Does anyone know how Java garbage collection works internally?",0,QUESTION,QUORA
+"I found a useful explanation of REST API status codes in the official HTTP specification.",0,COMMENT,QUORA
+"Here is the official Spring Security reference: docs.spring.io/spring-security/reference/index.html. It explains authentication and authorization.",0,ANSWER,QUORA
+"The Apache Kafka GitHub repository contains the source code and examples: github.com/apache/kafka.",0,COMMENT,QUORA
+"I used developer.mozilla.org to understand how HTTP requests and responses work.",0,ANSWER,QUORA
+"Does anyone have experience contributing to open source projects on github.com?",0,QUESTION,QUORA
+"The official Docker documentation at docs.docker.com explains networking between containers.",0,COMMENT,QUORA
+"I found the PostgreSQL source code and issue discussions useful: github.com/postgres/postgres.",0,ANSWER,QUORA
+"Where can I find the official documentation for Python virtual environments? I found docs.python.org useful.",0,QUESTION,QUORA
+"This GitHub repository contains sample Spring Boot projects for learning: github.com/spring-projects.",0,COMMENT,QUORA
+"The official scikit-learn website has examples for text classification and model evaluation.",0,ANSWER,QUORA
+"Has anyone tried the sample machine learning notebooks published in public GitHub repositories?",0,QUESTION,QUORA
+"I cleared my entire credit card debt in just 10 days using this secret website. Everyone should try it!",1,COMMENT,QUORA
+"Looking for a way to earn 5000 dollars every week? This guaranteed investment platform doubles your money.",1,QUESTION,QUORA
+"I made enough money to quit my job after joining this private crypto investment group. Message me for access.",1,COMMENT,QUORA
+"This website guarantees instant loan approval without income verification. Apply now before the offer expires.",1,ANSWER,QUORA
+"I paid off my student loans in two weeks using this special financial method. Visit our website to learn more.",1,COMMENT,QUORA
+"Want to turn 100 dollars into 10000 dollars in a month? Our automated trading system guarantees profits.",1,QUESTION,QUORA
+"I recovered from years of debt after purchasing this exclusive credit repair package. Limited slots available.",1,ANSWER,QUORA
+"Join my private Telegram group for guaranteed daily stock market profits. Send me a message for payment details.",1,COMMENT,QUORA
+"This investment opportunity offers completely risk-free returns of 30 percent every month. Register today.",1,ANSWER,QUORA
+"Has anyone tried this secret passive income system? They claim you can earn thousands without doing any work.",1,QUESTION,QUORA
+"I made 8000 dollars last month with this guaranteed crypto bot. Buy access through our official store.",1,COMMENT,QUORA
+"Struggling with loan repayments? Our special program guarantees debt elimination within seven days.",1,ANSWER,QUORA
+"Why work a regular job when this online platform promises 500 dollars daily with zero experience?",1,QUESTION,QUORA
+"My financial situation completely changed after buying this exclusive wealth building course. Order yours now.",1,COMMENT,QUORA
+"Get instant approval for a large personal loan with no credit checks. Apply through our website immediately.",1,ANSWER,QUORA
