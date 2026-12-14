@@ -25,13 +25,27 @@ def health_check():
 
 @app.post("/predict", response_model=PredictionResponse)
 def predict(request: PredictionRequest):
-    return predict_spam(request.message)
+    try:
+        return predict_spam(request.message)
+
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="An unexpected error occurred during prediction."
+        )
 
 @app.post(
     "/predict/batch",
     response_model=BatchPredictionResponse
 )
 def predict_batch(request: BatchPredictionRequest):
-    results = predict_multiple(request.messages)
+    try:
+        results = predict_multiple(request.messages)
 
-    return {"results": results}
+        return {"results": results}
+
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="An unexpected error occurred during batch prediction."
+        )
