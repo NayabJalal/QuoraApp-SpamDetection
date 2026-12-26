@@ -31,16 +31,21 @@ def clean_text(text):
     return text
 
 def predict_spam(message):
+    #Check that the input is String or not!!
     if not isinstance(message, str):
         raise TypeError("Message must be a string.")
-
+    #Reject Empty Message
     if not message.strip():
         raise ValueError("Message cannot be empty.")
-
+    #Clean the message
     cleaned_message = clean_text(message)
+    #Transform it using the word Vectorization
     word_features = word_vectorizer.transform([cleaned_message])
+    #Transform it using the Character Vectorization
     char_features = char_vectorizer.transform([cleaned_message])
+    #Combine two feature sets
     combined_features = hstack([word_features, char_features])
+    #Feature to LinearSVC Model
     prediction = model.predict(combined_features)[0]
     score = model.decision_function(combined_features)[0]
     label = "SPAM" if prediction == 1 else "NOT SPAM"
@@ -81,3 +86,10 @@ def predict_multiple(messages):
         })
 
     return results
+
+def is_Model_Ready():
+    return all([
+        model is not None,
+        word_vectorizer is not None,
+        char_vectorizer is not None
+    ])

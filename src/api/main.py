@@ -1,5 +1,9 @@
 from fastapi import FastAPI, HTTPException
-from src.api.predictor import predict_spam, predict_multiple
+from src.api.predictor import (
+    predict_spam,
+    predict_multiple,
+    is_Model_Ready
+)
 from src.api.schemas import (
     PredictionRequest,
     PredictionResponse,
@@ -22,6 +26,27 @@ def health_check():
         "status": "healthy",
         "service": "QuoraApp AI Content Moderation"
     }
+
+@app.get("/live")
+def  liveness_check():
+    return{
+        "status" : "alive"
+    }
+
+@app.get("/ready")
+def readyness_check():
+    if is_Model_Ready():
+        return{
+            "status" : "ready",
+            "model_loaded" : True
+        }
+    raise HTTPException(
+        status_code=503,
+        detail={
+            "status" : "Not_ready",
+            "model_loaded" : False
+        }
+    )
 
 @app.post("/predict", response_model=PredictionResponse)
 def predict(request: PredictionRequest):
