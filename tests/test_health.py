@@ -3,7 +3,7 @@ from src.api.main import app
 
 client = TestClient(app)
 
-def test_health_check():
+def test_health_check(client):
     response = client.get("/health")
 
     assert response.status_code == 200
@@ -12,7 +12,7 @@ def test_health_check():
         "service" : "QuoraApp AI Content Moderation"
     }
 
-def test_liveness_check():
+def test_liveness_check(client):
     response = client.get("/live")
 
     assert response.status_code == 200
@@ -22,7 +22,7 @@ def test_liveness_check():
     }
 
 
-def test_readiness_check():
+def test_readiness_check(client):
     response = client.get("/ready")
 
     assert response.status_code == 200

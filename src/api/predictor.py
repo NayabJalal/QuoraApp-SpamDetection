@@ -1,18 +1,29 @@
 import joblib, re, html
 from pathlib import Path
 from scipy.sparse import hstack
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
 MODEL_DIR = PROJECT_ROOT / "models"
-model = joblib.load(MODEL_DIR / "quora_spam_model.joblib")
 
-word_vectorizer = joblib.load(
-    MODEL_DIR / "word_tfidf_vectorizer.joblib"
-)
+model = None
+word_vectorizer = None
+char_vectorizer = None
 
-char_vectorizer = joblib.load(
-    MODEL_DIR / "char_tfidf_vectorizer.joblib"
-)
+def load_model_artifacts():
+    global model, word_vectorizer, char_vectorizer
+
+    model = joblib.load(
+        MODEL_DIR / "quora_spam_model.joblib"
+    )
+
+    word_vectorizer = joblib.load(
+        MODEL_DIR / "word_tfidf_vectorizer.joblib"
+    )
+
+    char_vectorizer = joblib.load(
+        MODEL_DIR / "char_tfidf_vectorizer.joblib"
+    )
+
 def clean_text(text):
     text = str(text)
     text = re.sub(r"<[^>]+>", " ", text)

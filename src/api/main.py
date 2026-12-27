@@ -1,8 +1,12 @@
 from fastapi import FastAPI, HTTPException
+from contextlib import asynccontextmanager
+from fastapi import Request
+from fastapi.responses import JSONResponse
 from src.api.predictor import (
     predict_spam,
     predict_multiple,
-    is_Model_Ready
+    is_Model_Ready,
+    load_model_artifacts
 )
 from src.api.schemas import (
     PredictionRequest,
@@ -11,8 +15,26 @@ from src.api.schemas import (
     BatchPredictionResponse
     )
 
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    load_model_artifacts()
 
-app = FastAPI()
+    yield
+
+app = FastAPI(lifespan=lifespan)
+
+@app.exception_handler(Exception)
+async def global_exception_handler(
+    request: Request,
+    exc: Exception
+):
+    return JSONResponse(
+        status_code=500,
+        content={
+            "detail": "An unexpected server error occurred."
+        }
+    )
+
 
 @app.get("/")
 def home():
@@ -50,27 +72,10 @@ def readyness_check():
 
 @app.post("/predict", response_model=PredictionResponse)
 def predict(request: PredictionRequest):
-    try:
-        return predict_spam(request.message)
-
-    except Exception:
-        raise HTTPException(
-            status_code=500,
-            detail="An unexpected error occurred during prediction."
-        )
+    return predict_spam(request.message)
 
 @app.post(
-    "/predict/batch",
-    response_model=BatchPredictionResponse
-)
+    "/predict/batch", response_model=BatchPredictionResponse)
 def predict_batch(request: BatchPredictionRequest):
-    try:
-        results = predict_multiple(request.messages)
-
-        return {"results": results}
-
-    except Exception:
-        raise HTTPException(
-            status_code=500,
-            detail="An unexpected error occurred during batch prediction."
-        )
+    results = predict_multiple(request.messages)
+    return {"results": results}
